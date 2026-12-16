@@ -1,0 +1,99 @@
+{
+  "timezone": "Europe/Ljubljana",
+  "slot_minutes": 30,
+  "hours": {
+    "start": "08:00",
+    "end": "16:00"
+  },
+  "hours_label": "ponedeljek do petek, od 08:00 do 16:00",
+  "slot_times": [
+    "08:00",
+    "08:30",
+    "09:00",
+    "09:30",
+    "10:00",
+    "10:30",
+    "11:00",
+    "11:30",
+    "12:00",
+    "12:30",
+    "13:00",
+    "13:30",
+    "14:00",
+    "14:30",
+    "15:00",
+    "15:30"
+  ],
+  "range": {
+    "from": "2026-12-17",
+    "to": "2027-01-15"
+  },
+  "closed_dates": [
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02"
+  ],
+  "closed_label": "Sobote, nedelje, 24., 25. in 26. december 2026, 31. december 2026 ter 1. in 2. januar 2027.",
+  "weekends": "closed",
+  "open_dates": [
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06",
+    "2027-01-07",
+    "2027-01-08",
+    "2027-01-11",
+    "2027-01-12",
+    "2027-01-13",
+    "2027-01-14",
+    "2027-01-15"
+  ],
+  "doctors": [
+    {
+      "id": "nika-jurisevic",
+      "name": "dr. Nika Juriševič",
+      "title": "specialistka dermatovenerologije",
+      "focus": "Pregledi kože in madežev.",
+      "working_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "hours": {
+        "start": "08:00",
+        "end": "16:00"
+      },
+      "hours_label": "ponedeljek do petek, od 08:00 do 16:00"
+    },
+    {
+      "id": "andrej-zupan",
+      "name": "dr. Andrej Zupan",
+      "title": "specialist dermatovenerologije",
+      "focus": "Akne, luskavica in kontrolni pregledi.",
+      "working_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "hours": {
+        "start": "08:00",
+        "end": "16:00"
+      },
+      "hours_label": "ponedeljek do petek, od 08:00 do 16:00"
+    }
+  ]
+}

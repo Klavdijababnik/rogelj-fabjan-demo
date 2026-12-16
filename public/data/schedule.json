@@ -1,0 +1,3664 @@
+{
+  "timezone": "Europe/Ljubljana",
+  "note": "Deterministic seeded occupancy for the demo. Bookings made in the browser stay in localStorage and are not included.",
+  "range": {
+    "from": "2026-12-17",
+    "to": "2027-01-15"
+  },
+  "days": [
+    {
+      "date": "2026-12-17",
+      "open": true,
+      "closed_reason": null,
+      "slots": [
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "08:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "08:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "09:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "09:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "10:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "10:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "11:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "11:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "12:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "12:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "13:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "13:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "14:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "14:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "15:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "15:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "08:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "08:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "09:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "09:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "10:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "10:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "11:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "11:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "12:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "12:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "13:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "13:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "14:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "14:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "15:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "15:30",
+          "taken": true
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "open": true,
+      "closed_reason": null,
+      "slots": [
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "08:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "08:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "09:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "09:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "10:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "10:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "11:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "11:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "12:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "12:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "13:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "13:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "14:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "14:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "15:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "15:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "08:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "08:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "09:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "09:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "10:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "10:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "11:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "11:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "12:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "12:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "13:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "13:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "14:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "14:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "15:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "15:30",
+          "taken": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "open": false,
+      "closed_reason": "weekend",
+      "slots": []
+    },
+    {
+      "date": "2026-12-20",
+      "open": false,
+      "closed_reason": "weekend",
+      "slots": []
+    },
+    {
+      "date": "2026-12-21",
+      "open": true,
+      "closed_reason": null,
+      "slots": [
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "08:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "08:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "09:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "09:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "10:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "10:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "11:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "11:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "12:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "12:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "13:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "13:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "14:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "14:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "15:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "15:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "08:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "08:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "09:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "09:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "10:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "10:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "11:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "11:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "12:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "12:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "13:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "13:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "14:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "14:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "15:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "15:30",
+          "taken": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "open": true,
+      "closed_reason": null,
+      "slots": [
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "08:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "08:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "09:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "09:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "10:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "10:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "11:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "11:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "12:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "12:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "13:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "13:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "14:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "14:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "15:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "15:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "08:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "08:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "09:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "09:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "10:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "10:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "11:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "11:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "12:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "12:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "13:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "13:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "14:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "14:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "15:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "15:30",
+          "taken": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "open": true,
+      "closed_reason": null,
+      "slots": [
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "08:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "08:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "09:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "09:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "10:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "10:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "11:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "11:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "12:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "12:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "13:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "13:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "14:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "14:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "15:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "15:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "08:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "08:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "09:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "09:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "10:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "10:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "11:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "11:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "12:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "12:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "13:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "13:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "14:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "14:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "15:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "15:30",
+          "taken": true
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "open": false,
+      "closed_reason": "holiday",
+      "slots": []
+    },
+    {
+      "date": "2026-12-25",
+      "open": false,
+      "closed_reason": "holiday",
+      "slots": []
+    },
+    {
+      "date": "2026-12-26",
+      "open": false,
+      "closed_reason": "holiday",
+      "slots": []
+    },
+    {
+      "date": "2026-12-27",
+      "open": false,
+      "closed_reason": "weekend",
+      "slots": []
+    },
+    {
+      "date": "2026-12-28",
+      "open": true,
+      "closed_reason": null,
+      "slots": [
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "08:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "08:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "09:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "09:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "10:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "10:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "11:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "11:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "12:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "12:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "13:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "13:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "14:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "14:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "15:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "15:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "08:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "08:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "09:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "09:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "10:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "10:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "11:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "11:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "12:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "12:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "13:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "13:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "14:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "14:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "15:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "15:30",
+          "taken": true
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "open": true,
+      "closed_reason": null,
+      "slots": [
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "08:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "08:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "09:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "09:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "10:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "10:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "11:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "11:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "12:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "12:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "13:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "13:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "14:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "14:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "15:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "15:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "08:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "08:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "09:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "09:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "10:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "10:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "11:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "11:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "12:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "12:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "13:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "13:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "14:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "14:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "15:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "15:30",
+          "taken": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "open": true,
+      "closed_reason": null,
+      "slots": [
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "08:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "08:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "09:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "09:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "10:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "10:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "11:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "11:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "12:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "12:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "13:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "13:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "14:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "14:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "15:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "15:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "08:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "08:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "09:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "09:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "10:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "10:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "11:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "11:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "12:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "12:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "13:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "13:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "14:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "14:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "15:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "15:30",
+          "taken": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "open": false,
+      "closed_reason": "holiday",
+      "slots": []
+    },
+    {
+      "date": "2027-01-01",
+      "open": false,
+      "closed_reason": "holiday",
+      "slots": []
+    },
+    {
+      "date": "2027-01-02",
+      "open": false,
+      "closed_reason": "holiday",
+      "slots": []
+    },
+    {
+      "date": "2027-01-03",
+      "open": false,
+      "closed_reason": "weekend",
+      "slots": []
+    },
+    {
+      "date": "2027-01-04",
+      "open": true,
+      "closed_reason": null,
+      "slots": [
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "08:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "08:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "09:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "09:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "10:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "10:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "11:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "11:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "12:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "12:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "13:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "13:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "14:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "14:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "15:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "15:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "08:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "08:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "09:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "09:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "10:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "10:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "11:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "11:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "12:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "12:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "13:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "13:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "14:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "14:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "15:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "15:30",
+          "taken": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "open": true,
+      "closed_reason": null,
+      "slots": [
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "08:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "08:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "09:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "09:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "10:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "10:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "11:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "11:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "12:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "12:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "13:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "13:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "14:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "14:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "15:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "15:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "08:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "08:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "09:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "09:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "10:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "10:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "11:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "11:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "12:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "12:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "13:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "13:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "14:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "14:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "15:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "15:30",
+          "taken": true
+        }
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "open": true,
+      "closed_reason": null,
+      "slots": [
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "08:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "08:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "09:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "09:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "10:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "10:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "11:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "11:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "12:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "12:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "13:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "13:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "14:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "14:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "15:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "15:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "08:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "08:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "09:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "09:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "10:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "10:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "11:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "11:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "12:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "12:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "13:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "13:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "14:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "14:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "15:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "15:30",
+          "taken": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "open": true,
+      "closed_reason": null,
+      "slots": [
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "08:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "08:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "09:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "09:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "10:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "10:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "11:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "11:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "12:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "12:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "13:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "13:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "14:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "14:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "15:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "15:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "08:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "08:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "09:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "09:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "10:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "10:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "11:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "11:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "12:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "12:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "13:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "13:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "14:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "14:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "15:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "15:30",
+          "taken": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-08",
+      "open": true,
+      "closed_reason": null,
+      "slots": [
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "08:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "08:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "09:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "09:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "10:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "10:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "11:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "11:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "12:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "12:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "13:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "13:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "14:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "14:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "15:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "15:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "08:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "08:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "09:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "09:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "10:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "10:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "11:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "11:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "12:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "12:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "13:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "13:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "14:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "14:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "15:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "15:30",
+          "taken": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-09",
+      "open": false,
+      "closed_reason": "weekend",
+      "slots": []
+    },
+    {
+      "date": "2027-01-10",
+      "open": false,
+      "closed_reason": "weekend",
+      "slots": []
+    },
+    {
+      "date": "2027-01-11",
+      "open": true,
+      "closed_reason": null,
+      "slots": [
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "08:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "08:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "09:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "09:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "10:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "10:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "11:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "11:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "12:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "12:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "13:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "13:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "14:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "14:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "15:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "15:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "08:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "08:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "09:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "09:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "10:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "10:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "11:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "11:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "12:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "12:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "13:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "13:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "14:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "14:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "15:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "15:30",
+          "taken": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-12",
+      "open": true,
+      "closed_reason": null,
+      "slots": [
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "08:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "08:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "09:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "09:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "10:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "10:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "11:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "11:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "12:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "12:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "13:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "13:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "14:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "14:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "15:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "15:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "08:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "08:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "09:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "09:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "10:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "10:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "11:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "11:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "12:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "12:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "13:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "13:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "14:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "14:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "15:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "15:30",
+          "taken": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-13",
+      "open": true,
+      "closed_reason": null,
+      "slots": [
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "08:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "08:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "09:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "09:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "10:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "10:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "11:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "11:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "12:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "12:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "13:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "13:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "14:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "14:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "15:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "15:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "08:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "08:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "09:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "09:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "10:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "10:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "11:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "11:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "12:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "12:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "13:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "13:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "14:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "14:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "15:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "15:30",
+          "taken": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-14",
+      "open": true,
+      "closed_reason": null,
+      "slots": [
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "08:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "08:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "09:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "09:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "10:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "10:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "11:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "11:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "12:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "12:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "13:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "13:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "14:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "14:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "15:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "15:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "08:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "08:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "09:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "09:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "10:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "10:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "11:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "11:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "12:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "12:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "13:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "13:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "14:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "14:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "15:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "15:30",
+          "taken": true
+        }
+      ]
+    },
+    {
+      "date": "2027-01-15",
+      "open": true,
+      "closed_reason": null,
+      "slots": [
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "08:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "08:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "09:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "09:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "10:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "10:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "11:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "11:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "12:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "12:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "13:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "13:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "14:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "14:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "15:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "nika-jurisevic",
+          "doctor_name": "dr. Nika Juriševič",
+          "time": "15:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "08:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "08:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "09:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "09:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "10:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "10:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "11:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "11:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "12:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "12:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "13:00",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "13:30",
+          "taken": false
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "14:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "14:30",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "15:00",
+          "taken": true
+        },
+        {
+          "doctor_id": "andrej-zupan",
+          "doctor_name": "dr. Andrej Zupan",
+          "time": "15:30",
+          "taken": true
+        }
+      ]
+    }
+  ]
+}
