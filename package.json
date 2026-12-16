@@ -3,7 +3,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build && node scripts/migrate.mjs",
+    "build": "node --experimental-strip-types scripts/export-static-data.ts && next build",
     "start": "next start",
     "check": "node --experimental-strip-types scripts/check-clinic.ts"
   },

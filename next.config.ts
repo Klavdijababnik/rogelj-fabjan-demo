@@ -1,7 +1,13 @@
 import type { NextConfig } from "next";
 
+const basePath = "/rogelj-fabjan-demo";
+
 const nextConfig: NextConfig = {
-  serverExternalPackages: ["@electric-sql/pglite", "pg"],
+  output: "export",
+  basePath,
+  assetPrefix: basePath,
+  trailingSlash: true,
+  images: { unoptimized: true },
   poweredByHeader: false,
 };
 
