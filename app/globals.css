@@ -328,6 +328,25 @@ button:focus-visible, a:focus-visible, .day-switch button:focus-visible {
 
 .loading, .empty { color: var(--muted); }
 
+.book-form { display: grid; gap: 12px; margin-bottom: 8px; }
+.book-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.book-form label { display: grid; gap: 4px; font-weight: 700; font-size: 0.92rem; }
+.book-form input, .book-form select {
+  font: inherit;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: white;
+  color: var(--ink);
+}
+.form-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.ok-note {
+  background: var(--free-bg);
+  color: var(--free-ink);
+  border-radius: 12px;
+  padding: 10px 12px;
+}
+
 .booking-panel { padding: 8px 18px 12px; }
 
 .booking-panel ol { list-style: none; margin: 0; padding: 0; }
@@ -391,7 +410,7 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
 .endpoint ul { padding-left: 1.2rem; }
 
 @media (max-width: 900px) {
-  .hero, .doctor-grid { grid-template-columns: 1fr; }
+  .hero, .doctor-grid, .book-grid { grid-template-columns: 1fr; }
   .day-switch { display: flex; }
   .week-grid { display: block; }
   .day { display: none; }

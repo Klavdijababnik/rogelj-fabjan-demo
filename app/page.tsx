@@ -1,17 +1,6 @@
 import { ClinicDemo } from "@/components/ClinicDemo";
-import { weekSchedule } from "@/lib/store";
-import type { WeekPayload } from "@/lib/types";
 
-export const dynamic = "force-dynamic";
-
-export default async function HomePage() {
-  let initial: WeekPayload | null = null;
-  try {
-    initial = await weekSchedule(null);
-  } catch {
-    initial = null;
-  }
-
+export default function HomePage() {
   return (
     <main>
       <section className="hero wrap">
@@ -26,13 +15,13 @@ export default async function HomePage() {
         <aside className="card voice-card">
           <h2>Pogovor z Majo</h2>
           <p>
-            Pritisnite gumb v spodnjem kotu. Povejte Maji dan, uro in zdravnika. Maja preveri proste
-            termine in potrditev zapiše na ta urnik.
+            Pritisnite gumb v spodnjem kotu in se pogovorite z Majo. Prost termin potrdite v obrazcu
+            pod urnikom. Potrditev ostane v tem brskalniku.
           </p>
           <ol>
             <li>Povejte dan, uro in zdravnika.</li>
             <li>Maja preveri, kateri termini so prosti.</li>
-            <li>Potrditev se izpiše med rezervacijami.</li>
+            <li>V obrazcu potrdite termin. Ime se izpiše med rezervacijami.</li>
           </ol>
         </aside>
       </section>
@@ -65,7 +54,7 @@ export default async function HomePage() {
         </div>
       </section>
 
-      <ClinicDemo initial={initial} />
+      <ClinicDemo />
     </main>
   );
 }

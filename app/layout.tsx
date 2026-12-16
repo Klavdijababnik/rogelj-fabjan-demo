@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Fraunces, Source_Sans_3 } from "next/font/google";
-import { ELEVENLABS_AGENT_ID } from "@/lib/config";
+import { BASE_PATH, ELEVENLABS_AGENT_ID } from "@/lib/config";
 import { VoiceScript } from "@/components/VoiceScript";
 import "./globals.css";
 
@@ -37,7 +37,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           Vsi podatki so izmišljeni. Na tej strani ni pravih pacientov.
         </div>
         <header className="site-header">
-          <a className="brand" href="/">
+          <a className="brand" href={`${BASE_PATH}/`}>
             <svg className="seal" viewBox="0 0 42 42" aria-hidden="true">
               <rect x="1.5" y="1.5" width="39" height="39" rx="12" fill="none" stroke="currentColor" strokeWidth="1.6" />
               <path d="M21 12v18M12 21h18" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
@@ -48,9 +48,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             </span>
           </a>
           <nav>
-            <a href="/#urnik">Urnik</a>
-            <a href="/#rezervacije">Rezervacije</a>
-            <a href="/api">API</a>
+            <a href={`${BASE_PATH}/#urnik`}>Urnik</a>
+            <a href={`${BASE_PATH}/#rezervacije`}>Rezervacije</a>
+            <a href={`${BASE_PATH}/api/`}>Podatki</a>
           </nav>
         </header>
         <div id="vsebina">{children}</div>
@@ -62,7 +62,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               predstavitvi.
             </p>
             <p>
-              <a href="/api">Dokumentacija API</a>
+              <a href={`${BASE_PATH}/api/`}>Statični podatki urnika</a>
             </p>
           </div>
         </footer>
